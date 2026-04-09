@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palette from Image -->
+    <color name="milk">#FBF7F4</color>
+    <color name="oat">#E5DED2</color>
+    <color name="taupe">#A39382</color>
+    <color name="mocha">#685D54</color>
+    <color name="charcoal">#232323</color>
+
+    <!-- Mapping Palette to Functional Names -->
+    <color name="primary_dark">#232323</color> <!-- charcoal -->
+    <color name="primary">#685D54</color>      <!-- mocha -->
+    <color name="accent_green">#A39382</color> <!-- taupe (used as accent) -->
+    <color name="soft_green">#E5DED2</color>   <!-- oat -->
+    <color name="background_pale">#FBF7F4</color> <!-- milk -->
+
+    <!-- Legacy/Auxiliary (Updating to match palette) -->
+    <color name="brown">#685D54</color>
+    <color name="brown_dark">#232323</color>
+    <color name="orange">#A39382</color>
+    <color name="background_soft">#FBF7F4</color>
+    <color name="text_dark">#232323</color>
+    <color name="gray">#A39382</color>
+    <color name="light_gray">#E5DED2</color>
+
+    <!-- Shimmer colors -->
+    <color name="shimmer_base">#E5DED2</color>
+    <color name="shimmer_highlight">#FBF7F4</color>
+</resources>
